@@ -1,0 +1,7 @@
+# Acceptance plan
+Support local Windows 10/11 x64. Verify manual capture, durable history, deduplicated successful installations, inventory changes, matched comparisons and five evidence labels, model gates and held-out scoring, UI controls and two export formats. Missing sources must remain visible. Use isolated fixtures for repeatable tests. Never install updates or transmit telemetry outside this computer. Scheduled capture requires explicit opt-in.
+Hybrid deployment keeps probes native, authenticates loopback ingestion, runs UI and API with analytics in Compose and persists SQLite and models in a named volume. Preserve native fallback.
+Check native periodic capture separately from logon registration. Verify fresh host data through nginx and compare the persisted SQLite reading and an isolated model across container recreation.
+
+## Update workflow acceptance
+Search for visible, uninstalled offers manually and every six hours. Preserve the previous successful scan on failure. Expose provider metadata and source links when available. Keep documented statements distinct from operational risk rules. Do not download or install update payloads. Require a saved pre-update observation before a session can advance. Persist the selected identity, recovery state and comparison endpoints. Warn about overlapping installs, missing values and incompatible observations. Two readings suffice for immediate reports, independent of model readiness.

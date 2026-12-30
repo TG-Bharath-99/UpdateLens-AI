@@ -1,0 +1,265 @@
+@import "tailwindcss";
+:root {
+  font-family: "Segoe UI", sans-serif;
+}
+main {
+  --card: white;
+  --line: #e0e6ef;
+  --muted: #5b6c81;
+  --accent: #007663;
+  background: #f4f7fb;
+  min-height: 100vh;
+  margin-left: 230px;
+  padding: 36px 4%;
+  color: #15243b;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.dark main {
+  --card: #18283c;
+  --line: #31445a;
+  --muted: #afbed1;
+  --accent: #47dfc3;
+  background: #0c1827;
+  color: white;
+  color-scheme: dark;
+}
+aside {
+  background: #101f33;
+  color: white;
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 230px;
+  padding: 35px 16px;
+}
+strong,
+h3,
+button,
+a,
+.device,
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+strong {
+  font-size: 20px;
+  padding-left: 10px;
+  margin-bottom: 50px;
+}
+em,
+strong svg {
+  color: #52e0c1;
+  font-style: normal;
+}
+svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
+strong svg,
+.device svg {
+  width: 29px;
+  height: 29px;
+}
+button,
+a,
+select {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 10px;
+  padding: 12px 17px;
+  background: #007867;
+  color: white;
+}
+button:hover,
+a:hover {
+  filter: brightness(1.14);
+}
+button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+nav button {
+  width: 100%;
+  background: transparent;
+  color: #b9c7db;
+  margin-bottom: 9px;
+}
+nav button:hover,
+.chosen {
+  background: #184044;
+  color: #69efd3;
+}
+footer {
+  position: absolute;
+  bottom: 32px;
+  left: 30px;
+  color: #acbbcd;
+  font-size: 12px;
+  line-height: 2;
+}
+header {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+small {
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  font-size: 11px;
+}
+h1,
+h2 {
+  font-size: 30px;
+  letter-spacing: -1px;
+  font-weight: 700;
+}
+h2 {
+  font-size: 25px;
+  margin-top: 8px;
+}
+h3 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+section,
+.device {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  padding: 22px;
+  min-width: 0;
+  box-shadow: 0 3px 6px #12244204;
+  overflow-wrap: anywhere;
+}
+.device {
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.device span {
+  margin-left: auto;
+  text-align: right;
+  font-size: 13px;
+  color: var(--muted);
+}
+p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 7px 0;
+  line-height: 1.65;
+}
+b,
+.device svg,
+h3 svg,
+.link {
+  color: var(--accent);
+}
+.link,
+.event,
+select {
+  padding: 9px 0;
+  background: transparent;
+}
+select {
+  border: 1px solid var(--line);
+  padding: 7px;
+  color: inherit;
+  background: var(--card);
+}
+progress {
+  accent-color: #00ae95;
+  width: 100%;
+}
+.event {
+  flex-direction: column;
+  align-items: start;
+  width: 100%;
+  text-align: left;
+  color: inherit;
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.selected,
+.event:hover {
+  background: #02b89918;
+}
+table {
+  width: 100%;
+  font-size: 12px;
+  text-align: left;
+  margin-top: 14px;
+}
+@media (max-width: 850px) {
+  aside {
+    position: static;
+    width: auto;
+    padding: 16px;
+  }
+  strong {
+    margin-bottom: 12px;
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  nav button {
+    width: auto;
+    font-size: 12px;
+    margin: 0;
+    padding: 8px;
+  }
+  footer {
+    display: none;
+  }
+  main {
+    margin: 0;
+    padding: 20px;
+  }
+  section {
+    padding: 15px;
+  }
+}
+.scroll {
+  overflow: auto;
+}
+.scroll table {
+  min-width: 480px;
+  font-size: 14px;
+}
+.scroll td,
+.scroll th {
+  border-bottom: 1px solid var(--line);
+  padding: 10px 8px;
+  white-space: nowrap;
+}
+.step,
+.notes {
+  border-top: 1px solid var(--line);
+  margin: 16px 0;
+  padding-top: 14px;
+}
+.risk {
+  border-left: 3px solid var(--accent);
+  padding: 10px 14px;
+  background: #0cb59e0d;
+  margin: 14px 0;
+}
+summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 600;
+}
+nav button {
+  padding-inline: 10px;
+}
+aside {
+  overflow-y: auto;
+}
+@media (max-height: 600px) {
+  footer {
+    display: none;
+  }
+}
